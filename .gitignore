@@ -1,0 +1,21 @@
+# Build outputs
+target/
+*.class
+*.jar
+*.log
+
+# Native build artifacts (rebuild with build.ps1 or build.sh)
+native/*.dll
+native/*.so
+native/*.dylib
+native/*.obj
+native/*.exp
+native/*.lib
+native/*.pdb
+
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
